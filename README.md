@@ -1,4 +1,4 @@
-# NextFaster E-Commerce Platform
+# E-Commerce Platform
 
 A highly performant, themeable e-commerce template built using Next.js 15, Drizzle ORM, Neon Postgres Serverless, and Tailwind CSS. The interface features a custom premium emerald design language for a vibrant, fast user experience.
 
